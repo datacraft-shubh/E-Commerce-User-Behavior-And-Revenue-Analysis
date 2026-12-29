@@ -3,7 +3,7 @@
 ### An end-to-end analysis of revenue, customer behavior, product performance, conversion funnels, and customer retention
 
 **Tools:** Google BigQuery · SQL · Power BI · DAX  
-**Dataset:** Google BigQuery Public Dataset — `thelook_ecommerce`  
+**Dataset:** Google BigQuery Public Dataset — `thelook_ecommerce` 
 **Project Type:** End-to-End E-Commerce Data Analytics
 
 ---
