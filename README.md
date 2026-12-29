@@ -32,7 +32,7 @@ The Power BI dashboard is divided into four interactive pages, each focusing on 
 
 ### Page 1: Executive Summary
 
-<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/a9da013492d0fcac2bf8559a39ff9557b2472fed/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%201%3A-%20Executive%20Summary/Page%201-%20Executive%20Summary.png" />
+<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/a9da013492d0fcac2bf8559a39ff9557b2472fed/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%201%3A-%20Executive%20Summary/Page%201-%20Executive%20Summary.png" /](https://github.com/datacraft-shubh/E-Commerce-User-Behavior-And-Revenue-Analysis/blob/ab5f8c8eb8527b8c062fc8c799e557cef8a33e70/dashbords/Page%201%3A-%20Executive%20Summary/Page%201-%20Executive%20Summary.png>
 
 Provides an overview of overall business performance through key KPIs, revenue segmentation, customer acquisition channels, and funnel performance.
 
