@@ -45,7 +45,7 @@ Provides an overview of overall business performance through key KPIs, revenue s
 
 ### Page 2: Sales & Product Analysis
 
-<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/0be01e04a1fa6be276ec13e2c84773681097c966/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%202%3A-%20Sales%20%26%20Prodcut/Page%202-%20Sales%20%26%20Product.png" />
+<img width="1152" src="https://github.com/datacraft-shubh/E-Commerce-User-Behavior-And-Revenue-Analysis/raw/9f8d8b8f3f3ad774388463a43bb96a5d55a9f22d/dashbords/Page%202%3A-%20Sales%20%26%20Prodcut/Page%202-%20Sales%20%26%20Product.png" />
 
 Analyzes revenue and profitability across brands, customer age groups, countries, order statuses, and monthly sales trends.
 
@@ -58,7 +58,7 @@ Analyzes revenue and profitability across brands, customer age groups, countries
 
 ### Page 3: Funnel Analysis
 
-<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/0be01e04a1fa6be276ec13e2c84773681097c966/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%203%3A-Funnel/Page%203-%20Funnel.png" />
+<img width="1152" src="https://github.com/datacraft-shubh/E-Commerce-User-Behavior-And-Revenue-Analysis/raw/9f8d8b8f3f3ad774388463a43bb96a5d55a9f22d/dashbords/Page%203%3A-Funnel/Page%203-%20Funnel.png" />
 
 Examines customer purchasing behavior and identifies conversion opportunities across the product, cart, and purchase stages.
 
@@ -70,7 +70,7 @@ Examines customer purchasing behavior and identifies conversion opportunities ac
 
 ### Page 4: Retention & RFM Analysis
 
-<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/0be01e04a1fa6be276ec13e2c84773681097c966/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%204%3A-%20Retention%20%26%20RFM/Page%204%20-%20Retention%20%26%20RFM.png" />
+<img width="1152" src="https://github.com/datacraft-shubh/E-Commerce-User-Behavior-And-Revenue-Analysis/raw/9f8d8b8f3f3ad774388463a43bb96a5d55a9f22d/dashbords/Page%204%3A-%20Retention%20%26%20RFM/Page%204%20-%20Retention%20%26%20RFM.png" />
 
 Analyzes customer retention using cohort analysis and identifies valuable customer groups through RFM segmentation.
 
